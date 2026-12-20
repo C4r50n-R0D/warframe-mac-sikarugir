@@ -2,7 +2,7 @@
 
 Run the official Windows build of Warframe on an M-series Mac with Sikarugir, a free, open-source Wine wrapper that uses Apple's Game Porting Toolkit. No CrossOver license needed.
 
-**Status:** one working run on a MacBook Air M3 (16 GB), macOS 26, Sikarugir Creator 1.0.2, template 1.0.31, engine `WS12WineSikarugir10.0_8`. The launcher opened and began downloading. In-game performance has not been tested. Treat this as a starting point, not a guarantee.
+**Status:** one working run on a MacBook Air M3 (16 GB), macOS 26, Sikarugir Creator 1.0.2, template 1.0.31, engine `WS12WineSikarugir10.0_8`. Tested by the author: the launcher installs and updates the game, and Warframe runs great with no issues on this setup. Results on other Macs and versions may differ.
 
 **What this package does not include:** Warframe, Wine, or any Sikarugir files. You download everything from the official sources, so nothing here redistributes anyone's software.
 
@@ -48,7 +48,8 @@ The script checks free space, installs Rosetta and Sikarugir Creator, and downlo
 
 ## What I did not confirm
 - Which of the steps above is the minimal set. The `dwrite` override is taken from CrossOver community tips; the Winetricks installs may not be needed.
-- Whether the game itself runs well, or at all, after the download.
+- Other hardware. This was tested on one machine (M3 Air, 16 GB); there are no benchmarks or numbers yet, only the author's report that it runs well.
+- `setup.sh`. It was written from the manual run and has not been run end to end; the manual steps are the tested path.
 
 ## Disclaimer
 Unofficial and unaffiliated with Digital Extremes, Apple, or the Sikarugir project. "Warframe" is a trademark of Digital Extremes. Provided as is, under the MIT license. Contributions that make the steps shorter or more reliable are welcome.
