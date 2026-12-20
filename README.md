@@ -46,10 +46,5 @@ The script checks free space, installs Rosetta and Sikarugir Creator, and downlo
 - **"Not enough free hard-disk space":** free more space and restart the launcher.
 - **Renderer problems:** on the Configuration tab try **DirectX to Vulkan (DXVK)**. The default is DXMT.
 
-## What I did not confirm
-- Which of the steps above is the minimal set. The `dwrite` override is taken from CrossOver community tips; the Winetricks installs may not be needed.
-- Other hardware. This was tested on one machine (M3 Air, 16 GB); there are no benchmarks or numbers yet, only the author's report that it runs well.
-- `setup.sh`. It was written from the manual run and has not been run end to end; the manual steps are the tested path.
-
 ## Disclaimer
 Unofficial and unaffiliated with Digital Extremes, Apple, or the Sikarugir project. "Warframe" is a trademark of Digital Extremes. Provided as is, under the MIT license. Contributions that make the steps shorter or more reliable are welcome.
