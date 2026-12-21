@@ -65,10 +65,19 @@ Work through these in order. Change one thing at a time and re-run **Test Run** 
 - **The download seems stuck:** give it a few minutes before restarting the launcher. This is general advice and was not tested here.
 
 **Performance and display**
-- **Renderer problems (graphical glitches, crash on start):** on the **Configuration** tab, change the graphics translation from the default **DXMT** to **DirectX to Vulkan (DXVK)**, then Test Run again.
+- **Renderer problems (graphical glitches, crash on start):** in the verified wrapper, both D3DMetal and DXVK were switched off, so the game ran on the wrapper's default renderer. Sikarugir's docs describe that default as WineD3D, which covers DirectX 11 and below. If you see rendering problems, try switching on **DXVK** or **D3DMetal** on the **Configuration** tab, one at a time. Neither was tried here.
 - **Low frame rate:** lower the in-game resolution and graphics settings, and close other heavy apps. A MacBook Air has no fan, so long sessions can throttle when it gets hot.
 
 **Still stuck?** Open an issue on this repo with your Mac model, macOS version, the engine you used, and the text of any error.
+
+## Reference configuration
+This is what the working wrapper contained, read from its files after the run. All of it was in place at once, and I did not isolate which parts are required.
+
+- Sikarugir Creator 1.0.2, template 1.0.31, engine `WS12WineSikarugir10.0_8` (Wine 10.0).
+- Wrapper settings (`Info.plist`): `D3DMETAL` 0, `DXVK` 0, `D9VK` 1, `CNC_DDRAW` 1, `WINEESYNC` 1, `WINEMSYNC` 1.
+- Program path: `/users/Sikarugir/AppData/Local/Warframe/Downloaded/Public/Tools/Launcher.exe`.
+- Winetricks installed: `corefonts` (with its font set), `vcrun2022` and `d3dcompiler_47`.
+- Wine registry: `dwrite` override set to disabled, plus native overrides added by the Winetricks installs.
 
 ## Disclaimer
 Unofficial and unaffiliated with Digital Extremes, Apple, or the Sikarugir project. "Warframe" is a trademark of Digital Extremes. Provided as is, under the MIT license. Contributions that make the steps shorter or more reliable are welcome.
